@@ -34,3 +34,4 @@ func Is(err, target error) bool {
 
 ```
 
+Note that ID would typically be <package-name>.myerror, or at least this how v.io/v23/verror was used.
